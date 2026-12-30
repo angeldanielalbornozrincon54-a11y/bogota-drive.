@@ -1,0 +1,27 @@
+; Engine configuration file.
+; Optimized starter project for low-end Android devices.
+
+config_version=5
+
+[application]
+
+config/name="Bogota Drive"
+run/main_scene="res://main.tscn"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/handheld/orientation=0
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.52, 0.72, 0.86, 1)
+
+[physics]
+
+3d/default_gravity=9.8
